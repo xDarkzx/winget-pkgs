@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: GigChain.GigChainKeys
+PackageVersion: 0.13.0
+PackageLocale: en-US
+Publisher: GigChain
+PublisherUrl: https://xdarkzx.github.io/GigChain-Keys/
+PublisherSupportUrl: https://github.com/xDarkzx/GigChain-Keys/issues
+PackageName: GigChain Keys
+PackageUrl: https://xdarkzx.github.io/GigChain-Keys/
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/xDarkzx/GigChain-Keys/blob/main/LICENSE
+Copyright: Copyright (C) 2026 GigChain contributors. GPL-3.0-or-later.
+ShortDescription: Free live keyboard rig host, a MainStage alternative for Windows, Mac and Linux.
+Description: |-
+  GigChain Keys is a free, open-source app for keyboard players on stage. It hosts your VST plugins,
+  switches sounds per song and patch, layers and splits the keyboard, shows chord charts and lyrics,
+  loops live, and comes with its own piano, supersaw and ambient pad instruments. No account, no subscription.
+Moniker: gigchain-keys
+Tags:
+- keyboard
+- live
+- mainstage
+- midi
+- music
+- piano
+- synth
+- vst
+- vst3
+- vst-host
+ReleaseNotesUrl: https://github.com/xDarkzx/GigChain-Keys/releases/tag/v0.13.0
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
