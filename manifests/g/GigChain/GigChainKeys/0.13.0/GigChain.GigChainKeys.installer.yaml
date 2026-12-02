@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+
+PackageIdentifier: GigChain.GigChainKeys
+PackageVersion: 0.13.0
+InstallerType: inno
+MinimumOSVersion: 10.0.17763.0
+UpgradeBehavior: install
+ProductCode: '{74122740-AA8A-4712-9184-00E0369F6041}_is1'
+ReleaseDate: 2026-11-29
+FileExtensions:
+- gigchain
+Installers:
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://github.com/xDarkzx/GigChain-Keys/releases/download/v0.13.0/GigChainKeys-0.13.0-x64-setup.exe
+  InstallerSha256: 9F5B4F6E19DDD8343DC30380DD83D7D19A85A0FDDCE524DD11E447893BEBCF7D
+  InstallerSwitches:
+    Custom: /ALLUSERS
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://github.com/xDarkzx/GigChain-Keys/releases/download/v0.13.0/GigChainKeys-0.13.0-x64-setup.exe
+  InstallerSha256: 9F5B4F6E19DDD8343DC30380DD83D7D19A85A0FDDCE524DD11E447893BEBCF7D
+  InstallerSwitches:
+    Custom: /CURRENTUSER
+ManifestType: installer
+ManifestVersion: 1.10.0
